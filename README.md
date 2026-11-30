@@ -91,7 +91,3 @@
 </p>
 
 ---
-
----
-
-**Open to collaborations on impactful AI and engineering projects.**

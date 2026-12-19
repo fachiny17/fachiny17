@@ -2,7 +2,7 @@
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="assets/banner-dark.svg">
-  <img src="assets/banner-light.svg" alt="IHEANYI, FAVOUR CHISOM — Mechanical Engineering, AI/ML and software development" width="100%">
+  <img src="assets/banner-light.svg" alt="IHEANYI, FAVOUR CHISOM - Mechanical Engineering, AI/ML and software development" width="100%">
 </picture>
 
 <br/>

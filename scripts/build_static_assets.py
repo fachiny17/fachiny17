@@ -17,14 +17,14 @@ from theme import MONO, PALETTES, SANS, esc, open_svg  # noqa: E402
 NAME_FIRST = "IHEANYI,"
 NAME_SECOND = "FAVOUR CHISOM"
 ROLES = [
-    "Mechanical Engineering · Final Year",
+    "Mechanical Engineering · Graduate",
     "AI / ML Practitioner",
     "Software Developer",
 ]
 CHIPS = [("Nigeria", None), ("UTC+1", None), ("Open to collaborate", "live")]
 ABOUT = [  # (key, value-kind, value)   kind: str | list
     ("location", "str", "Nigeria"),
-    ("background", "str", "Mechanical Engineering (final year)"),
+    ("background", "str", "Mechanical Engineering Graduate"),
     ("focus", "list", ["AI / ML", "Software development", "Continuous learning"]),
     ("open_to", "str", "AI/ML · software dev · mechanical engineering"),
     ("off_duty", "list", ["Football", "Short-distance athletics"]),

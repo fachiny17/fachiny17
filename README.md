@@ -24,7 +24,7 @@
 
 <p align="center">
 Mechanical engineering by training, AI/ML and software by practice.<br/>
-I turn real-world problems into working solutions, and I'm always learning the next thing.
+I'm always learning the next thing.
 </p>
 
 <picture>

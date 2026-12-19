@@ -116,8 +116,8 @@ I'm always learning the next thing.
   <a href="https://github.com/fachiny17/NexLearn"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/repo-1-dark.svg"><img width="49%" alt="NexLearn" src="assets/repo-1-light.svg"></picture></a>
   <a href="https://github.com/fachiny17/NucleiScan_AI"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/repo-2-dark.svg"><img width="49%" alt="NucleiScan_AI" src="assets/repo-2-light.svg"></picture></a>
   <a href="https://github.com/fachiny17/machine_learning"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/repo-3-dark.svg"><img width="49%" alt="machine_learning" src="assets/repo-3-light.svg"></picture></a>
-  <a href="https://github.com/fachiny17/my_python_projects_and_hacks"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/repo-4-dark.svg"><img width="49%" alt="my_python_projects_and_hacks" src="assets/repo-4-light.svg"></picture></a>
-  <a href="https://github.com/fachiny17/MATLAB"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/repo-5-dark.svg"><img width="49%" alt="MATLAB" src="assets/repo-5-light.svg"></picture></a>
+  <a href="https://github.com/fachiny17/fraud-fl-research"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/repo-4-dark.svg"><img width="49%" alt="fraud-fl-research" src="assets/repo-4-light.svg"></picture></a>
+  <a href="https://github.com/fachiny17/naija-flavours"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/repo-5-dark.svg"><img width="49%" alt="naija-flavours" src="assets/repo-5-light.svg"></picture></a>
 </p>
 <!-- PROJECTS:END -->
 

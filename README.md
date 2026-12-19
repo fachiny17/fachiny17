@@ -149,7 +149,7 @@ I turn real-world problems into working solutions, and I'm always learning the n
   <a href="https://github.com/fachiny17"><img src="https://img.shields.io/badge/GitHub-Follow-0f172a?style=for-the-badge&logo=github&logoColor=white" alt="Follow on GitHub" /></a>
 </p>
 
-<p align="center"><sub>⚽ Football &nbsp;·&nbsp; 🏃 Short-distance athletics &nbsp;·&nbsp; stats refresh themselves daily via GitHub Actions</sub></p>
+<p align="center"><sub>⚽ Football &nbsp;·&nbsp; 🏃 Short-distance athletics</sub></p>
 
 <br/>
 

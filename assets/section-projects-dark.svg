@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="830" height="64" viewBox="0 0 830 64" role="img" aria-label="Featured projects" font-family="'Inter','Segoe UI',-apple-system,BlinkMacSystemFont,'Helvetica Neue',Arial,sans-serif"><title>Featured projects</title><style>
+@keyframes rise{from{opacity:0;transform:translateY(6px)}to{opacity:1;transform:none}}
+@keyframes grow{from{transform:scaleX(0)}to{transform:scaleX(1)}}
+@keyframes growY{from{transform:scaleY(0)}to{transform:scaleY(1)}}
+@keyframes sweep{from{stroke-dashoffset:1}to{stroke-dashoffset:0}}
+@keyframes ping{0%{r:3.5;opacity:.9}100%{r:11;opacity:0}}
+.rise{animation:rise .7s ease-out both}
+.grow{transform-box:fill-box;transform-origin:left center;animation:grow .9s cubic-bezier(.2,.7,.2,1) both}
+.growY{transform-box:fill-box;transform-origin:center bottom;animation:growY .8s cubic-bezier(.2,.7,.2,1) both}
+.ping{animation:ping 2.4s ease-out infinite}
+@media (prefers-reduced-motion:reduce){*{animation:none!important}}
+</style><defs><linearGradient id="lndark04" x1="0" x2="1"><stop offset="0" stop-color="#22d3ee"/><stop offset=".5" stop-color="#818cf8" stop-opacity=".6"/><stop offset="1" stop-color="#818cf8" stop-opacity="0"/></linearGradient></defs><text x="2" y="38" font-family="'JetBrains Mono','SFMono-Regular',Consolas,'Liberation Mono',Menlo,monospace" font-size="14" font-weight="700" fill="#22d3ee">04</text><rect x="34" y="22" width="2" height="22" rx="1" fill="#1f2a3b"/><text x="50" y="41" font-size="24" font-weight="800" letter-spacing="-.3" fill="#e6edf3">Featured projects</text><text x="828" y="38" text-anchor="end" font-family="'JetBrains Mono','SFMono-Regular',Consolas,'Liberation Mono',Menlo,monospace" font-size="12" fill="#5b6b82">// most starred first</text><rect x="0" y="55" width="830" height="2" rx="1" fill="url(#lndark04)"/></svg>

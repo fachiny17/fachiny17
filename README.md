@@ -1,40 +1,53 @@
 <div align="center">
 
-# IHEANYI, FAVOUR CHISOM
-
-**Mechanical Engineering final year · AI/ML Practitioner · Software Developer**
-
-<img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&weight=500&size=20&duration=3000&pause=1000&color=0891B2&center=true&vCenter=true&width=520&lines=Mechanical+Engineering+Graduate;AI%2FML+Enthusiast;Building+Real-World+Solutions" alt="Typing animation: Mechanical Engineering Graduate, AI/ML Enthusiast, Building Real-World Solutions" />
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/banner-dark.svg">
+  <img src="assets/banner-light.svg" alt="IHEANYI, FAVOUR CHISOM — Mechanical Engineering, AI/ML and software development" width="100%">
+</picture>
 
 <br/>
 
-<img src="https://komarev.com/ghpvc/?username=fachiny17&label=Profile%20views&color=0891B2&style=flat-square" alt="Profile views" />
-<a href="https://github.com/fachiny17?tab=followers"><img src="https://img.shields.io/github/followers/fachiny17?label=Followers&logo=github&color=0891B2&style=flat-square" alt="GitHub followers" /></a>
+<a href="https://www.linkedin.com/in/fachiny17"><img src="https://img.shields.io/badge/LinkedIn-fachiny17-0891B2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
+<a href="https://github.com/fachiny17?tab=followers"><img src="https://img.shields.io/github/followers/fachiny17?label=Followers&logo=github&style=for-the-badge&color=0891B2&labelColor=0f172a" alt="GitHub followers" /></a>
+<img src="https://komarev.com/ghpvc/?username=fachiny17&label=Profile%20views&color=0891B2&style=for-the-badge&labelColor=0f172a" alt="Profile views" />
 
 </div>
 
----
+<br/>
 
-## About Me
-<img align="right" alt="coding" width="300" src="https://media.giphy.com/media/ZVik7pBtu9dNS/giphy.gif">
+<p align="center">
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/section-about-dark.svg">
+  <img src="assets/section-about-light.svg" alt="About me" width="100%">
+</picture>
+</p>
 
-- 🌍 **Location:** Nigeria
-- 🎓 **Background:** Mechanical Engineering
-- 🧠 **Focus:** AI/ML, software development, and continuous learning
-- 🤝 **Open to:** collaborations across AI/ML, software development, and mechanical engineering
-- ⚽ **Outside of code:** football and short-distance athletics
+<p align="center">
+Mechanical engineering by training, AI/ML and software by practice.<br/>
+I turn real-world problems into working solutions, and I'm always learning the next thing.
+</p>
 
----
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/about-dark.svg">
+  <img src="assets/about-light.svg" alt="About me as a terminal card" width="100%">
+</picture>
 
-## Tech Stack
+<br/>
 
-<table>
+<p align="center">
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/section-stack-dark.svg">
+  <img src="assets/section-stack-light.svg" alt="Tech stack" width="100%">
+</picture>
+</p>
+
+<table align="center">
   <tr>
     <td><b>Languages</b></td>
     <td><img src="https://skillicons.dev/icons?i=python,matlab,js,html,css" alt="Python, MATLAB, JavaScript, HTML, CSS" /></td>
   </tr>
   <tr>
-    <td><b>Frameworks &amp; Databases</b></td>
+    <td><b>Backend &amp; Databases</b></td>
     <td><img src="https://skillicons.dev/icons?i=flask,postgresql" alt="Flask, PostgreSQL" /></td>
   </tr>
   <tr>
@@ -44,10 +57,10 @@
   <tr>
     <td><b>Data Science</b></td>
     <td>
-      <img src="https://img.shields.io/badge/NumPy-013243?style=flat-square&logo=numpy&logoColor=white" alt="NumPy" />
-      <img src="https://img.shields.io/badge/Pandas-150458?style=flat-square&logo=pandas&logoColor=white" alt="Pandas" />
-      <img src="https://img.shields.io/badge/scikit--learn-F7931E?style=flat-square&logo=scikit-learn&logoColor=white" alt="scikit-learn" />
-      <img src="https://img.shields.io/badge/Matplotlib-11557C?style=flat-square&logo=matplotlib&logoColor=white" alt="Matplotlib" />
+      <img src="https://img.shields.io/badge/NumPy-013243?style=for-the-badge&logo=numpy&logoColor=white" alt="NumPy" />
+      <img src="https://img.shields.io/badge/Pandas-150458?style=for-the-badge&logo=pandas&logoColor=white" alt="Pandas" />
+      <img src="https://img.shields.io/badge/scikit--learn-F7931E?style=for-the-badge&logo=scikit-learn&logoColor=white" alt="scikit-learn" />
+      <img src="https://img.shields.io/badge/Matplotlib-11557C?style=for-the-badge&logo=matplotlib&logoColor=white" alt="Matplotlib" />
     </td>
   </tr>
   <tr>
@@ -56,38 +69,93 @@
   </tr>
 </table>
 
----
+<br/>
 
-## GitHub Analytics
+<p align="center">
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/section-numbers-dark.svg">
+  <img src="assets/section-numbers-light.svg" alt="GitHub in numbers" width="100%">
+</picture>
+</p>
 
-<div align="center">
+<p align="center">
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/stats-overview-dark.svg">
+  <img src="assets/stats-overview-light.svg" alt="Lifetime GitHub numbers: commits, pull requests, issues, reviews, stars, repositories" width="100%">
+</picture>
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/stats-activity-dark.svg">
+  <img src="assets/stats-activity-light.svg" alt="Contribution activity over the last 12 months with streaks" width="100%">
+</picture>
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/stats-heatmap-dark.svg">
+  <img src="assets/stats-heatmap-light.svg" alt="Contribution heatmap for the last 12 months" width="100%">
+</picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="assets/stats-languages-dark.svg"><img src="assets/stats-languages-light.svg" alt="Top languages by code size" width="49%"></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="assets/stats-mix-dark.svg"><img src="assets/stats-mix-light.svg" alt="Mix of commits, pull requests, issues and reviews" width="49%"></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="assets/stats-weekday-dark.svg"><img src="assets/stats-weekday-light.svg" alt="Contributions by day of the week" width="49%"></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="assets/stats-years-dark.svg"><img src="assets/stats-years-light.svg" alt="Contributions per year" width="49%"></picture>
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/stats-prs-dark.svg">
+  <img src="assets/stats-prs-light.svg" alt="Recent pull requests" width="100%">
+</picture>
+</p>
 
-<img width="48%" src="https://raw.githubusercontent.com/fachiny17/fachiny17/main/profile-summary-card-output/tokyonight/0-profile-details.svg" alt="Profile details" />
-<img width="48%" src="https://raw.githubusercontent.com/fachiny17/fachiny17/main/profile-summary-card-output/tokyonight/3-stats.svg" alt="Top languages used in repositories" />
-<img width="48%" src="https://raw.githubusercontent.com/fachiny17/fachiny17/main/profile-summary-card-output/tokyonight/2-most-commit-language.svg" alt="Top languages by commits" />
-<img width="48%" src="https://raw.githubusercontent.com/fachiny17/fachiny17/main/profile-summary-card-output/tokyonight/4-productive-time.svg" alt="Most productive time of day" />
+<br/>
 
-</div>
+<p align="center">
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/section-projects-dark.svg">
+  <img src="assets/section-projects-light.svg" alt="Featured projects" width="100%">
+</picture>
+</p>
 
----
+<!-- PROJECTS:START -->
+<p align="center"><sub>Featured projects appear here after the first run of the “Update profile stats” workflow.</sub></p>
+<!-- PROJECTS:END -->
 
-## Contribution Snake
+<br/>
+
+<p align="center">
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/section-snake-dark.svg">
+  <img src="assets/section-snake-light.svg" alt="Contribution graph" width="100%">
+</picture>
+</p>
 
 <div align="center">
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/fachiny17/fachiny17/output/github-snake-dark.svg">
-    <source media="(prefers-color-scheme: light)"
-      srcset="https://raw.githubusercontent.com/fachiny17/fachiny17/output/github-snake.svg">
-    <img alt="Contribution snake animation" src="https://raw.githubusercontent.com/fachiny17/fachiny17/output/github-snake.svg">
+    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/fachiny17/fachiny17/output/github-snake.svg">
+    <img alt="Contribution snake animation" src="https://raw.githubusercontent.com/fachiny17/fachiny17/output/github-snake.svg" width="100%">
   </picture>
-</div> 
+</div>
 
----
+<br/>
 
-## Connect With Me
 <p align="center">
-<a href="https://github.com/fachiny17"><img src="https://skillicons.dev/icons?i=github" /></a>
-<a href="https://www.linkedin.com/in/fachiny17"><img src="https://skillicons.dev/icons?i=linkedin" /></a>
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/section-connect-dark.svg">
+  <img src="assets/section-connect-light.svg" alt="Let's connect" width="100%">
+</picture>
 </p>
 
----
+<p align="center">
+  Open to collaborations across <b>AI/ML</b>, <b>software development</b> and <b>mechanical engineering</b>.
+</p>
+
+<p align="center">
+  <a href="https://www.linkedin.com/in/fachiny17"><img src="https://img.shields.io/badge/LinkedIn-Connect-0891B2?style=for-the-badge&logo=linkedin&logoColor=white" alt="Connect on LinkedIn" /></a>
+  <a href="https://github.com/fachiny17"><img src="https://img.shields.io/badge/GitHub-Follow-0f172a?style=for-the-badge&logo=github&logoColor=white" alt="Follow on GitHub" /></a>
+</p>
+
+<p align="center"><sub>⚽ Football &nbsp;·&nbsp; 🏃 Short-distance athletics &nbsp;·&nbsp; stats refresh themselves daily via GitHub Actions</sub></p>
+
+<br/>
+
+<p align="center">
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/footer-dark.svg">
+  <img src="assets/footer-light.svg" alt="Thanks for stopping by" width="100%">
+</picture>
+</p>

@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="150" viewBox="0 0 1200 150" role="img" aria-label="Thanks for stopping by" font-family="'Inter','Segoe UI',-apple-system,BlinkMacSystemFont,'Helvetica Neue',Arial,sans-serif"><title>Thanks for stopping by</title><style>
+@keyframes rise{from{opacity:0;transform:translateY(6px)}to{opacity:1;transform:none}}
+@keyframes grow{from{transform:scaleX(0)}to{transform:scaleX(1)}}
+@keyframes growY{from{transform:scaleY(0)}to{transform:scaleY(1)}}
+@keyframes sweep{from{stroke-dashoffset:1}to{stroke-dashoffset:0}}
+@keyframes ping{0%{r:3.5;opacity:.9}100%{r:11;opacity:0}}
+.rise{animation:rise .7s ease-out both}
+.grow{transform-box:fill-box;transform-origin:left center;animation:grow .9s cubic-bezier(.2,.7,.2,1) both}
+.growY{transform-box:fill-box;transform-origin:center bottom;animation:growY .8s cubic-bezier(.2,.7,.2,1) both}
+.ping{animation:ping 2.4s ease-out infinite}
+@media (prefers-reduced-motion:reduce){*{animation:none!important}}
+
+    @keyframes drift{to{transform:translateX(-300px)}}
+    @keyframes driftr{to{transform:translateX(300px)}}
+    @keyframes bob{0%,100%{transform:translateY(0)}50%{transform:translateY(-4px)}}
+    .w1{animation:drift 9s linear infinite}.w2{animation:driftr 14s linear infinite}
+    .txt{animation:bob 4s ease-in-out infinite}
+    @media (prefers-reduced-motion:reduce){*{animation:none!important}}
+    </style><defs><linearGradient id="wg" x1="0" x2="1"><stop offset="0" stop-color="#22d3ee"/><stop offset="1" stop-color="#818cf8"/></linearGradient><clipPath id="fr"><rect width="1200" height="150" rx="22"/></clipPath></defs><g clip-path="url(#fr)"><g class="w2" opacity="0.1"><path d="M-220,104 q75,-26 150,0 t150,0 q75,-26 150,0 t150,0 q75,-26 150,0 t150,0 q75,-26 150,0 t150,0 q75,-26 150,0 t150,0 q75,-26 150,0 t150,0 q75,-26 150,0 t150,0 V160 H-220 Z" fill="url(#wg)"/></g><g class="w1" opacity="0.18"><path d="M-300,118 q75,-22 150,0 t150,0 q75,-22 150,0 t150,0 q75,-22 150,0 t150,0 q75,-22 150,0 t150,0 q75,-22 150,0 t150,0 q75,-22 150,0 t150,0 q75,-22 150,0 t150,0 V160 H-300 Z" fill="url(#wg)"/></g><g class="w1" opacity="0.35"><path d="M-260,134 q75,-16 150,0 t150,0 q75,-16 150,0 t150,0 q75,-16 150,0 t150,0 q75,-16 150,0 t150,0 q75,-16 150,0 t150,0 q75,-16 150,0 t150,0 q75,-16 150,0 t150,0 V160 H-260 Z" fill="url(#wg)"/></g></g><g class="txt"><text x="600.0" y="52" text-anchor="middle" font-size="24" font-weight="700" fill="#e6edf3">Thanks for stopping by</text><text x="600.0" y="78" text-anchor="middle" font-family="'JetBrains Mono','SFMono-Regular',Consolas,'Liberation Mono',Menlo,monospace" font-size="13" fill="#8b98ab">// let's build something useful together</text></g></svg>
